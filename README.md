@@ -25,8 +25,11 @@ Study/
         ├── pending.md            # preguntas, prácticas y dudas pendientes
         ├── learning-strategy.md  # diagnóstico de cómo aprendo
         ├── knowledge/            # notas conceptuales
-        └── reference/            # material de consulta
+        ├── reference/            # material de consulta
+        └── img/                  # diagramas SVG
 ```
+
+Los diagramas son SVG o texto: se ven igual en GitHub y en VS Code sin instalar nada.
 
 ## Cursos
 

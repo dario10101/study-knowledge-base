@@ -90,7 +90,8 @@ Courses/<Tema>/
 ├── pending.md              # preguntas, prácticas y dudas pendientes
 ├── learning-strategy.md    # diagnóstico de CÓMO aprendo en este curso
 ├── knowledge/              # una nota por concepto: NN_kebab-case.md
-└── reference/              # material de consulta: NN_kebab-case.md
+├── reference/              # material de consulta: NN_kebab-case.md
+└── img/                    # diagramas SVG de las notas (ver "Diagramas")
 ```
 
 - **`knowledge/` y `reference/`**: NN es el orden de repaso. Al añadir una nota, insértala en su orden lógico y renumera si hace falta, actualizando los enlaces (y el `README.md`).
@@ -99,6 +100,19 @@ Courses/<Tema>/
   - **Control de tamaño**: al leerlo al inicio de la sesión, si supera **~1.500 palabras** o el registro tiene **más de 10 entradas detalladas**, avísame y **pide autorización** antes de resumir. No lo resumas sin mi OK.
   - **Cómo resumir**: condensa las entradas antiguas en un bloque "Resumen <fecha inicio> → <fecha fin>" (punto de partida, avances, prácticas y patrones que surgieron). Mantén completas las entradas recientes. No toques las secciones de problemas, fortalezas y reglas, salvo para quitar lo que ya esté superado (y dímelo). Actualiza la línea de "Última actualización".
 - La estructura puede evolucionar si el conocimiento lo pide.
+
+## Diagramas
+
+Deben verse igual en GitHub y en el preview de VS Code **sin instalar nada**.
+
+- **Solo cuando aporten**: flujos (handshake, OAuth), relaciones entre componentes, mapas de conceptos. Nunca un diagrama por nota "porque sí".
+- **Caso simple → diagrama de texto** dentro de un bloque de código (p. ej. `Cliente → TLS → ALB → (texto plano) → App`).
+- **Caso con varias cajas o flechas → archivo SVG** que escribes tú a mano (XML), en `img/` del curso, enlazado con ruta relativa: `![Descripción](../img/NN_nombre.svg)`.
+  - Nombre con el prefijo `NN_` de la nota que lo usa. Al renumerar notas, renombra también sus SVG y actualiza los enlaces.
+  - **Fondo blanco** (un `<rect>` que cubra todo), para que se lea en modo oscuro.
+  - Fuentes del sistema (`font-family="sans-serif"`), sin fuentes, imágenes ni scripts externos.
+  - Sin `<svg>` dentro del `.md`: GitHub lo elimina.
+- **No uses Mermaid**: el preview de VS Code no lo muestra sin una extensión.
 
 ## Empezar un curso nuevo
 
