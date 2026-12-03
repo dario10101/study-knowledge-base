@@ -96,6 +96,8 @@ Courses/<Tema>/
 - **`knowledge/` y `reference/`**: NN es el orden de repaso. Al añadir una nota, insértala en su orden lógico y renumera si hace falta, actualizando los enlaces (y el `README.md`).
 - **`pending.md`**: añade cada pregunta o práctica que propongas; elimina lo resuelto (lo aprendido va a la nota y la evolución a `learning-strategy.md`). Regla: **no empezar una clase nueva con más de 2 preguntas pendientes.** Que no crezca sin control.
 - **`learning-strategy.md`**: problemas priorizados, fortalezas, reglas que me propongo y registro de evolución fechado. Actualízalo por iniciativa propia cuando observes un patrón nuevo, una mejora o un retroceso. Sé honesto y prioriza lo malo.
+  - **Control de tamaño**: al leerlo al inicio de la sesión, si supera **~1.500 palabras** o el registro tiene **más de 10 entradas detalladas**, avísame y **pide autorización** antes de resumir. No lo resumas sin mi OK.
+  - **Cómo resumir**: condensa las entradas antiguas en un bloque "Resumen <fecha inicio> → <fecha fin>" (punto de partida, avances, prácticas y patrones que surgieron). Mantén completas las entradas recientes. No toques las secciones de problemas, fortalezas y reglas, salvo para quitar lo que ya esté superado (y dímelo). Actualiza la línea de "Última actualización".
 - La estructura puede evolucionar si el conocimiento lo pide.
 
 ## Empezar un curso nuevo

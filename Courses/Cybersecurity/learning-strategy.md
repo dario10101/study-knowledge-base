@@ -2,7 +2,7 @@
 
 Observaciones del tutor sobre **cómo** aprendo, no sobre qué aprendo. Se actualiza cuando aparece un patrón nuevo, cuando uno mejora o cuando uno empeora.
 
-*Última actualización: 2026-10-16. Periodo observado: 2026-10-01 → 2026-10-16 (inicio del curso de ciberseguridad defensiva).*
+*Última actualización: 2026-12-03 (registro 10-01 → 10-16 resumido). Periodo observado: 2026-10-01 → 2026-10-19 (inicio del curso de ciberseguridad defensiva).*
 
 ---
 
@@ -74,17 +74,18 @@ Avanzo a clases nuevas con 3 a 5 preguntas sin responder. Ha mejorado desde que 
 
 ## Registro de evolución
 
+### Resumen 2026-10-01 → 2026-10-16
+
+- **Punto de partida**: modelo mental correcto a nivel de reconocimiento; confundía cifrado y hash; no sabía que el certificado autentica al servidor.
+- **Avances**: autocorrecciones cada vez más rápidas; deduje el cifrado híbrido solo; buen razonamiento de causa y consecuencia con Kerckhoffs; explicación oral de computación cuántica lineal y completa (10-13).
+- **Prácticas (10-16)**: de 0 de 4 a 3 de 4 en un día. jwt.io, usado luego como evidencia al responder. CloudTrail: **hallazgo real en el trabajo** (buckets de dev sin data events), método bien verificado y análisis de riesgo completo con una conclusión razonada de *riesgo aceptado* (aplicación real de la nota 01). El caso real de OAuth fue el aprendizaje de mayor calidad.
+- **Práctica del familiar (3 rondas, 10-16)**: fuerte el escenario de la estafa a los contactos (activo concreto y emocional). Débil: respondí "adivinar contraseñas" cuando WhatsApp no tiene contraseña, y minutos después repetí "cambiar contraseñas"; acciones no ejecutables; tono de regaño; no seguí el formato pedido. La ronda 3 mejoró claramente (~45 s, sin regaño, validar por otro canal), pero otra vez 2 de 3 acciones.
+- **Patrones que surgieron en este periodo** (detalle arriba): responder la mitad (2), "ya lo conocía" en CIA/NIST (6), mapeo débil de controles AWS como KMS, CloudTrail y STS (8), repetir "es interno, así que es seguro" después de refutarlo (5), hasta 5 preguntas pendientes acumuladas (9).
+
+### Entradas recientes
+
 | Fecha | Observación |
 |---|---|
-| 2026-10-01 | Inicio. Modelo mental correcto a nivel de reconocimiento; confusión entre cifrado y hash, y no sabía que el certificado autentica al servidor. |
-| 2026-10-02 → 10-05 | Primeras autocorrecciones. Patrón de responder la mitad de las preguntas. "Ya lo conocía" en CIA y NIST. |
-| 2026-10-06 → 10-07 | Deduje el cifrado híbrido solo. El mapeo de controles AWS en el ransomware fue débil (KMS, CloudTrail). Buen razonamiento de causa y consecuencia con Kerckhoffs. |
-| 2026-10-08 | Las preguntas pendientes llegaron a 5. Integridad: la idea de "hash sin clave" aún no estaba clara. |
-| 2026-10-13 | La explicación sobre computación cuántica fue lineal y completa en lo esencial. Mejora clara en la expresión oral. |
-| 2026-10-16 | Caso real de OAuth: muy buen aprendizaje. Repetí el argumento "es interno, así que es seguro" ya refutado. STS sin conectar a pesar de usarlo a diario. Prácticas realizadas: 0 de 4. Ese mismo día hice la **primera práctica** (jwt.io) y la usé como evidencia al responder: buen cambio. También la de CloudTrail, que produjo un **hallazgo real en el trabajo** (los buckets de dev sin data events). Cuando se le pidió el método, dio detalles precisos (pantalla, filtros, métricas) y resultó que había usado la herramienta correcta, una vista nueva de CloudTrail. Bien verificado. Cerró la práctica con un análisis de riesgo completo (regiones, independencia de las cuentas, valor de los datos, GuardDuty) y una conclusión razonada de **riesgo aceptado**. Es aplicación real de la nota 01. |
-| 2026-10-16 | Práctica del familiar (con el tutor haciendo de mamá). **Fuerte**: el escenario de la estafa a los contactos derriba el "no tengo nada" con un activo concreto y emocional, sin tecnicismos. **Débil**: a "¿cómo se meten a mi WhatsApp?" respondí con adivinar contraseñas, pero WhatsApp no tiene contraseña (otra vez el patrón 2: respondo algo cercano a la pregunta, no la pregunta). Dejé 2 de las 3 acciones para "luego te ayudo", así que no eran ejecutables. Duró unos 2 minutos, con muchas muletillas y un tono de regaño ("por no ser responsable"). | Después deduje bien el mecanismo (el código por SMS, la ingeniería social, el PIN como algo que sé), pero en la misma sesión volví a responder 2 de 3 subpreguntas, y la que me faltó era la acción práctica. |
-| 2026-10-16 | Ronda 2: minutos después de concluir que "WhatsApp no tiene contraseña", dije "hay que cambiar esas contraseñas". Es el patrón 4: el concepto entra antes que la palabra, y bajo presión vuelvo al guion de siempre. Tampoco seguí el formato pedido (escenario, mecanismo y 3 acciones), y usé la vergüenza ("el vecino") como argumento. |
-| 2026-10-16 | Ronda 3: **mejora clara**. Unos 45 segundos, sin regaño. Usé lo que dijo la mamá ("tuviste suerte"), di la acción del código con "incluso si te lo pido yo" y propuse validar por otro canal. Faltó dejar el PIN puesto en ese momento: otra vez 2 de 3, aunque esta vez por poco. |
-| 2026-10-17 | Codificación, hash y cifrado: Base64 bien. **Dije "SHA-256, por ejemplo para contraseñas"**, lo contrario de la regla escrita en mi nota 08 (patrón 3: no consulto la KB; patrón 4: vocabulario). AES-GCM como "función de descifrado" y sin mencionar que es *autenticado*. Respondí 1 de las 2 preguntas (patrón 2). | Los patrones 2, 3 y 4 siguen activos aunque ya están documentados. Leerlos no basta: hace falta la regla de revisar antes de enviar. |
-| 2026-10-17 | Base64 "protegido": la primera respuesta exageró ("grave falla") y omitió la segunda subpregunta. Tras la pista, la respuesta fue **completa y bien estructurada**: TLS en tránsito → dónde termina TLS → logs. | Con una pista llego a la respuesta completa; sin ella, me quedo en la primera mitad. |
-| 2026-10-19 | Esteganografía: buena intuición de "capa adicional, no reemplazo". **La pregunta 2 pedía explícitamente "lo que sale y lo que entra" y respondí solo lo que entra** (patrón 2, otra vez con la pista escrita en la pregunta). Vocabulario: "superficie de ataque" por "probabilidad de ser detectado"; "se pierde la integridad" al interceptar. | El patrón 2 no depende de la dificultad: aparece incluso cuando la pregunta enumera las partes. La regla de releer la pregunta antes de enviar sigue sin aplicarse. |
+| 2026-10-17 | Codificación, hash y cifrado: Base64 bien. **Dije "SHA-256, por ejemplo para contraseñas"**, lo contrario de la regla escrita en mi nota 08 (patrón 3: no consulto la KB; patrón 4: vocabulario). AES-GCM como "función de descifrado" y sin mencionar que es *autenticado*. Respondí 1 de las 2 preguntas (patrón 2). Los patrones 2, 3 y 4 siguen activos aunque ya están documentados: leerlos no basta, hace falta la regla de revisar antes de enviar. |
+| 2026-10-17 | Base64 "protegido": la primera respuesta exageró ("grave falla") y omitió la segunda subpregunta. Tras la pista, la respuesta fue **completa y bien estructurada**: TLS en tránsito → dónde termina TLS → logs. Con una pista llego a la respuesta completa; sin ella, me quedo en la primera mitad. |
+| 2026-10-19 | Esteganografía: buena intuición de "capa adicional, no reemplazo". **La pregunta 2 pedía explícitamente "lo que sale y lo que entra" y respondí solo lo que entra** (patrón 2, otra vez con la pista escrita en la pregunta). Vocabulario: "superficie de ataque" por "probabilidad de ser detectado"; "se pierde la integridad" al interceptar. El patrón 2 no depende de la dificultad: aparece incluso cuando la pregunta enumera las partes. La regla de releer la pregunta antes de enviar sigue sin aplicarse. |
